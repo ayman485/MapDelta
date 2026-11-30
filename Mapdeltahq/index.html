@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MapDelta Lead Desk</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="MapDelta texts every new roofing lead back within 60 seconds in your company's name, follows up for 7 days and books the inspection on your calendar. Done for you. $200 for 30 days, refunded if you get fewer than 3 extra estimates.">
+<meta name="description" content="Homeowners call 6 roofers and hear back from 1 or 2. MapDelta brings back your old quotes and answers new leads in 60 seconds, from your own texting number, and books the inspection. Nothing up front: $100 per homeowner who shows up.">
 <link rel="canonical" href="https://www.mapdeltahq.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MapDelta">
-<meta property="og:title" content="Every roofing lead texted back in 60 seconds">
-<meta property="og:description" content="We text your new leads in your name, follow up for 7 days and book the inspection. No call, no software, no contract. Saying yes takes one reply.">
+<meta property="og:title" content="$100 per homeowner who shows up for an inspection">
+<meta property="og:description" content="We bring back your old quotes and text new leads in 60 seconds from your own number. Nothing up front. You pay only when a homeowner shows up.">
 <meta property="og:url" content="https://www.mapdeltahq.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,22 +19,22 @@
 <style>
 /* Layout: slate "night" hero with a live text thread, then light sections cut by a roof-pitch edge; a 6 PM to 9 AM night strip is the signature graphic. */
 :root{
-  --page:#F1F3F2; --surface:#FFFFFF; --ink:#141C24; --muted:#56626D; --line:#D6DCDB;
-  --slate:#17212B; --slate-2:#22303D; --on-slate:#EEF2F4; --on-slate-muted:#9DABB6; --slate-line:#33434F;
-  --amber:#FFB21E; --amber-ink:#1C1405; --amber-deep:#9A5B00; --amber-soft:#FFF1D2;
-  --bubble-out:#2F7CF6; --bubble-in:#E7EBEE; --bubble-in-ink:#141C24; --ok:#1E8A55;
+  --page:#F4EFE3; --surface:#FFFCF5; --ink:#17261D; --muted:#5A665C; --line:#DCD3BF;
+  --slate:#1D3A2B; --slate-2:#264A37; --on-slate:#F4EFE3; --on-slate-muted:#B8C5B8; --slate-line:#36594A;
+  --amber:#D9B45A; --amber-ink:#1A1505; --amber-deep:#7A5A12; --amber-soft:#F4E7C2;
+  --bubble-out:#2F7CF6; --bubble-in:#ECE6D8; --bubble-in-ink:#17261D; --ok:#2E7D4F;
   --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
   --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --page:#0E151C; --surface:#16212B; --ink:#E9EEF1; --muted:#A1AEB8; --line:#2A3A47;
-  --slate:#0A1016; --slate-2:#141E28; --slate-line:#2A3A47;
-  --amber-deep:#FFC24D; --amber-soft:#2B2210; --bubble-in:#25323E; --bubble-in-ink:#E9EEF1; --ok:#4FCB8B; color-scheme:dark}}
+  --page:#0F1913; --surface:#16241C; --ink:#EEE9DC; --muted:#A9B4A9; --line:#2A3D31;
+  --slate:#0B140F; --slate-2:#13221A; --slate-line:#2A3D31;
+  --amber-deep:#E3C46F; --amber-soft:#2A2413; --bubble-in:#22332A; --bubble-in-ink:#EEE9DC; --ok:#5FCB8B; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --page:#0E151C; --surface:#16212B; --ink:#E9EEF1; --muted:#A1AEB8; --line:#2A3A47;
-  --slate:#0A1016; --slate-2:#141E28; --slate-line:#2A3A47;
-  --amber-deep:#FFC24D; --amber-soft:#2B2210; --bubble-in:#25323E; --bubble-in-ink:#E9EEF1; --ok:#4FCB8B; color-scheme:dark}
+  --page:#0F1913; --surface:#16241C; --ink:#EEE9DC; --muted:#A9B4A9; --line:#2A3D31;
+  --slate:#0B140F; --slate-2:#13221A; --slate-line:#2A3D31;
+  --amber-deep:#E3C46F; --amber-soft:#2A2413; --bubble-in:#22332A; --bubble-in-ink:#EEE9DC; --ok:#5FCB8B; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -53,8 +53,8 @@ a{color:inherit}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;font:700 1.08rem/1 var(--display);letter-spacing:-.01em;padding:18px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
-.btn-amber{background:var(--amber);color:var(--amber-ink);box-shadow:0 10px 30px -10px rgba(255,178,30,.55)}
-.btn-amber:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(255,178,30,.7)}
+.btn-amber{background:var(--amber);color:var(--amber-ink);box-shadow:0 10px 30px -10px rgba(217,180,90,.55)}
+.btn-amber:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(217,180,90,.7)}
 .btn svg{width:18px;height:18px;flex:none}
 .btn[disabled]{opacity:.6;cursor:wait}
 
@@ -62,7 +62,7 @@ a{color:inherit}
 .hero{background:var(--slate);color:var(--on-slate);position:relative;overflow:hidden;
   margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
 .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(60% 50% at 85% 20%,rgba(47,124,246,.18),transparent 70%),radial-gradient(40% 40% at 10% 100%,rgba(255,178,30,.10),transparent 70%)}
+  background:radial-gradient(60% 50% at 85% 20%,rgba(47,124,246,.18),transparent 70%),radial-gradient(40% 40% at 10% 100%,rgba(217,180,90,.10),transparent 70%)}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;position:relative}
 .brand{display:inline-flex;align-items:center;gap:10px;font:800 1.25rem/1 var(--display);color:var(--on-slate);text-decoration:none;letter-spacing:-.02em}
 .brand svg{width:28px;height:20px}
@@ -93,9 +93,9 @@ a{color:inherit}
 .ph-who span{font-size:.75rem;color:#56626D}
 .thread{display:flex;flex-direction:column;gap:8px;padding:14px 14px 16px;min-height:356px}
 .sys{align-self:center;font:600 .68rem/1.3 var(--mono);color:#7A8690;text-align:center;letter-spacing:.02em}
-.sys.alert{color:#9A5B00;background:#FFF1D2;padding:6px 10px;border-radius:8px}
+.sys.alert{color:#7A5A12;background:#F4E7C2;padding:6px 10px;border-radius:8px}
 .b{max-width:84%;padding:9px 13px;border-radius:18px;font-size:.9rem;line-height:1.35}
-.b.in{align-self:flex-start;background:#E7EBEE;color:#141C24;border-bottom-left-radius:6px}
+.b.in{align-self:flex-start;background:var(--bubble-in);color:var(--bubble-in-ink);border-bottom-left-radius:6px}
 .b.out{align-self:flex-end;background:#2F7CF6;color:#FFFFFF;border-bottom-right-radius:6px}
 .booked{align-self:stretch;display:flex;align-items:center;gap:10px;background:#E6F5EC;color:#14532D;border-radius:14px;padding:10px 12px;font:600 .85rem/1.3 var(--body)}
 .booked svg{width:20px;height:20px;flex:none;color:#1E8A55}
@@ -120,7 +120,7 @@ section{padding-block:clamp(64px,9vw,112px)}
 .night{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px)}
 .strip{position:relative;height:200px;margin-top:8px}
 .track{position:absolute;left:0;right:0;top:50%;height:10px;transform:translateY(-50%);border-radius:999px;
-  background:linear-gradient(90deg,var(--slate-2) 0%,var(--slate) 40%,var(--slate) 75%,#7A8C99 100%)}
+  background:linear-gradient(90deg,var(--slate-2) 0%,var(--slate) 40%,var(--slate) 75%,#8FA393 100%)}
 .hours{position:absolute;left:0;right:0;top:calc(50% + 14px);display:flex;justify-content:space-between;font:600 .72rem/1 var(--mono);color:var(--muted)}
 .mk{position:absolute;display:grid;gap:4px;width:max-content;max-width:min(260px,58vw)}
 .mk::before{content:"";position:absolute;width:2px;background:currentColor;left:0}
@@ -262,7 +262,7 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
   <div class="wrap">
     <nav class="nav" aria-label="Main">
       <a class="brand" href="#top" aria-label="MapDelta home">
-        <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 18 14 3l13 15" fill="none" stroke="#FFB21E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 18 14 3l13 15" fill="none" stroke="#D9B45A" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
         MapDelta
       </a>
       <a class="nav-cta" href="#yes">Say yes</a>
@@ -270,9 +270,9 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
 
     <div class="hero-grid" id="top">
       <div>
-        <p class="kicker">For roofers who pay for leads</p>
-        <h1>Every new lead gets a text in <span class="hl">60 seconds.</span></h1>
-        <p class="lead">We text your new web, phone and Facebook leads in your company's name, follow up for 7 days, and book the inspection on your calendar. Day or night. You keep doing roofs.</p>
+        <p class="kicker">For roofers with quotes that never closed</p>
+        <h1>Homeowners call 6 roofers. <span class="hl">1 or 2 call back.</span></h1>
+        <p class="lead">Be the one who calls back. We start by bringing back the quotes you sent and never closed, from the texting number you already use, then answer every new lead within 60 seconds. You pay <strong>$100 only when a homeowner shows up</strong> for the inspection.</p>
         <div class="cta-row">
           <a class="btn btn-amber js-yes" href="mailto:help@mapdeltahq.com?subject=Yes%2C%20set%20up%20MapDelta&amp;body=Yes.%20My%20website%20is%3A%20">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -284,28 +284,28 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No sales call</li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No software to learn</li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No contract</li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Nothing to pay until texts are live</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Nothing up front</li>
         </ul>
       </div>
 
       <div>
-        <div class="phone" id="phone" role="img" aria-label="Example text thread: a hail-damage lead comes in at 8:14 PM, gets a text 38 seconds later and books an inspection for Saturday at 10 AM.">
-          <div class="timer" aria-hidden="true"><small>First reply in</small><b id="clock">0:38</b></div>
+        <div class="phone" id="phone" role="img" aria-label="Example text thread: a homeowner quoted in June gets a text from the roofer's own number, replies, and books an inspection for Saturday at 10 AM.">
+          <div class="timer" aria-hidden="true"><small>Quote sent</small><b id="clock">June</b></div>
           <div class="screen">
             <div class="ph-top"><span>8:14 PM</span><span>Fri</span></div>
-            <div class="ph-who"><div class="av">D</div><div><b>Dana, new lead</b><span>Website form · after hours</span></div></div>
+            <div class="ph-who"><div class="av">D</div><div><b>Dana, old quote</b><span>From your usual texting number</span></div></div>
             <div class="thread" id="thread">
-              <p class="sys alert">New form · 8:14 PM · "Hail damage, shingles in the yard"</p>
-              <p class="b out">Hi Dana, it's Northside Roofing. Sorry about the hail. Is anything leaking inside, or is it just the shingles?</p>
-              <p class="b in">No leak. Just want it checked before I call insurance.</p>
-              <p class="b out">Makes sense. We can have an inspector out Saturday at 10 AM or 1 PM. Which works?</p>
+              <p class="sys alert">Quoted in June · $11,400 · never followed up</p>
+              <p class="b out">Hi Dana, it's Northside Roofing. We quoted your roof back in June. Still on your list, or all sorted?</p>
+              <p class="b in">Still on the list. Insurance took forever, finally approved last week.</p>
+              <p class="b out">Good news. Want us to take a fresh look first? Saturday 10 AM or 1 PM?</p>
               <p class="b in">10 works 👍</p>
               <p class="booked"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".15"/><path d="M7 12.5 10.5 16 17 8.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Inspection booked: Sat 10:00 AM. On your calendar.</p>
               <span class="typing" aria-hidden="true"><i></i><i></i><i></i></span>
             </div>
           </div>
         </div>
-        <p class="ph-cap">Example thread. Names and times are made up.</p>
+        <p class="ph-cap">Example thread. Names, prices and times are made up.</p>
       </div>
     </div>
   </div>
@@ -318,7 +318,7 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
     <div class="head rv">
       <p class="kicker">Why speed wins the job</p>
       <h2>The homeowner books whoever answers first.</h2>
-      <p class="lead">Storm leads come in at night and on weekends, and most homeowners ask two or three roofers. Here's what one Friday evening looks like.</p>
+      <p class="lead">Homeowners call around 6 roofers and hear back from 1 or 2. Storm leads come in at night and on weekends. Here's what one Friday evening looks like for a new lead.</p>
     </div>
 
     <div class="night rv" role="img" aria-label="Timeline from 6 PM to 9 AM. The lead comes in at 8:14 PM, MapDelta texts at 8:15 PM and the inspection is booked by 8:31 PM. The office calls back at 8:02 AM, almost 12 hours later.">
@@ -350,11 +350,11 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
   <div class="wrap">
     <div class="head rv">
       <p class="kicker">What we do for you</p>
-      <h2>Three jobs, done every time, for every lead.</h2>
+      <h2>Old quotes first. Then every new lead.</h2>
     </div>
     <div class="three">
-      <div class="rv"><p class="big num">60<em>s</em></p><h3>Text back, fast</h3><p>A short, friendly text in your company's name goes out within a minute of a new form, missed call or Facebook lead. At 2 PM or 2 AM.</p></div>
-      <div class="rv"><p class="big num">7<em> days</em></p><h3>Follow up, politely</h3><p>Leads that go quiet get a few spaced check-ins. Anyone who says stop is never texted again.</p></div>
+      <div class="rv"><p class="big">Old quotes</p><h3>Bring back what you already paid for</h3><p>We text homeowners you quoted but never closed, from the number they already know (JobNimbus, OpenPhone or whatever you use). Many still need the roof.</p></div>
+      <div class="rv"><p class="big num">60<em>s</em></p><h3>Answer new leads, fast</h3><p>A short, friendly text in your company's name goes out within a minute of a new form or missed call, then a few polite check-ins over 7 days. Anyone who says stop is never texted again.</p></div>
       <div class="rv"><p class="big">Booked</p><h3>On your calendar</h3><p>We ask what your estimator would: leak or not, insurance or retail, address, best time. Then we book a real open slot.</p></div>
     </div>
     <div class="cadence rv" aria-label="Seven-day follow-up example">
@@ -377,15 +377,15 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
     </div>
     <ol class="steps">
       <li class="rv"><h3>You reply "yes"</h3><p>To our email, or with the button on this page. Add your website if you like. That's it from you.</p></li>
-      <li class="rv"><h3>We set it up in your name</h3><p>We connect to where your leads already come in (your website form, phone line, Facebook) and to your calendar. We send you the scripts to look over.</p></li>
-      <li class="rv"><h3>Texts go live, then you pay</h3><p>Your first $200 is due only once leads are getting texts. You get a short report every Friday: leads in, reply times, inspections booked.</p></li>
+      <li class="rv"><h3>We set it up in your name</h3><p>We text from the business number you already use (JobNimbus, OpenPhone and similar), start with your old quotes, then cover new leads. We send you the scripts to look over first.</p></li>
+      <li class="rv"><h3>You pay per show</h3><p>Nothing up front and no monthly fee. $100 for each homeowner who is there when your inspector arrives. You get a short report every Friday: who replied, who booked, who showed.</p></li>
     </ol>
     <div class="reply-demo rv">
       <div class="mail" aria-label="Example reply email">
         <div class="row"><span>To:</span><span>help@mapdeltahq.com</span></div>
         <b>yes</b>
       </div>
-      <p><strong>That's the whole sign-up.</strong> We reply within one business day with the two or three things we need, like where your form sends leads and which calendar to book on.</p>
+      <p><strong>That's the whole sign-up.</strong> We reply within one business day with the two or three things we need, like which texting number you use, your list of old quotes and which calendar to book on.</p>
     </div>
   </div>
 </section>
@@ -394,16 +394,16 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
   <div class="wrap">
     <div class="head rv">
       <p class="kicker">The deal</p>
-      <h2>$200 for your first 30 days. Refunded if it doesn't work.</h2>
+      <h2>Nothing up front. $100 when a homeowner shows up.</h2>
     </div>
     <div class="deal">
       <div class="price rv">
-        <div class="amt"><b class="num">$200</b><span>for 30 days of texts<br>after they go live</span></div>
+        <div class="amt"><b class="num">$100</b><span>per homeowner who shows up<br>for an inspection</span></div>
         <ul class="ticks">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Old quotes brought back from your own texting number</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>A text to every new lead within 60 seconds</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>7 days of follow-up for each lead</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Inspections booked onto your calendar</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Roofing scripts written for you, in your name</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>A person reads every conversation daily</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Friday report by email</li>
         </ul>
@@ -411,9 +411,9 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
       </div>
       <div class="promise rv">
         <p class="kicker">The promise</p>
-        <h3>Fewer than 3 extra estimates in 30 days? You get the $200 back.</h3>
-        <p>An "extra" estimate is one booked from a lead your team hadn't already answered. We count them together in the Friday report, so there's nothing to argue about.</p>
-        <small>After 30 days, keep going month to month or stop with one email.</small>
+        <h3>No show, no charge.</h3>
+        <p>You pay only when a homeowner is actually there for the inspection. Booked but didn't show, or cancelled? That's on us. We list every show in the Friday report, so there's nothing to argue about.</p>
+        <small>No setup fee, no monthly fee. Stop any time with one email.</small>
       </div>
     </div>
   </div>
@@ -426,10 +426,10 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
       <h2>We take the work. You keep your setup.</h2>
     </div>
     <div class="nots">
-      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No new app for your team</h3><p>We work with your form, phone and calendar, and send booked leads to JobNimbus, AccuLynx or a spreadsheet.</p></div></div>
+      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No new app for your team</h3><p>We text from the number you already use, like JobNimbus or OpenPhone, and book onto your calendar.</p></div></div>
       <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No sales call</h3><p>Everything is by email. If you'd like to talk, we're happy to, but you never have to.</p></div></div>
-      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No contract</h3><p>Month to month. One email stops it, with no cancellation fee.</p></div></div>
-      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No cold texting</h3><p>We only text people who contacted you first. Anyone who replies STOP is removed right away.</p></div></div>
+      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No contract, no monthly fee</h3><p>You only pay per homeowner who shows up. One email stops it.</p></div></div>
+      <div class="rv"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>No cold texting</h3><p>We only text homeowners who contacted you or got a quote from you. Anyone who replies STOP is removed right away.</p></div></div>
     </div>
   </div>
 </section>
@@ -441,11 +441,12 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
       <h2>Straight answers</h2>
     </div>
     <div class="faq">
-      <details><summary>Will homeowners know it's automated?</summary><p>The texts are short, written for roofing and signed with your company name. Anything that needs a real answer, like a price or an insurance question, comes straight to you.</p></details>
-      <details><summary>What do you need from me to start?</summary><p>Just a yes. After that we ask two or three things by email: where your website form sends leads, which phone line and Facebook page to cover, and which calendar to book on.</p></details>
-      <details><summary>How fast can texts go live?</summary><p>Usually within a few business days of your yes, depending on how your leads come in. You don't pay anything until they're live.</p></details>
-      <details><summary>How does the refund work?</summary><p>If we book fewer than 3 extra estimates in your first 30 days, we send the $200 back. We count them with you in the Friday reports.</p></details>
-      <details><summary>Is this software I have to run?</summary><p>No. It's a done-for-you service. We set it up, run it and watch it every day. You get booked inspections and a Friday email.</p></details>
+      <details><summary>Who reads the replies?</summary><p>A real person on our team reads every reply each day. Texts are short, written for roofing and signed with your company name. Anything about price or insurance comes straight to you.</p></details>
+      <details><summary>Why text from my own number?</summary><p>Homeowners already know it, it's already set up for business texting, and every reply lands where you can see it. Nothing new for your team.</p></details>
+      <details><summary>What do you need from me to start?</summary><p>Just a yes. After that we ask two or three things by email: which texting number or app you use, your list of quotes that didn't close, and which calendar to book on.</p></details>
+      <details><summary>How fast can texts go live?</summary><p>Usually within a few business days of your yes. You don't pay anything until a homeowner shows up for an inspection.</p></details>
+      <details><summary>What counts as a show?</summary><p>A homeowner who is there when your inspector arrives. No-shows and cancellations cost nothing. We confirm each one with you in the Friday report before you're billed.</p></details>
+      <details><summary>Is this software I have to run?</summary><p>No. It's a done-for-you service. We set it up, run it and watch it every day. You get inspections on your calendar and a Friday email.</p></details>
     </div>
   </div>
 </section>
@@ -458,7 +459,7 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
       <div class="rv">
         <p class="kicker" style="color:var(--amber)">Ready when you are</p>
         <h2 style="margin-top:16px">Saying yes takes <span>one reply.</span></h2>
-        <p class="lead">Email us the word "yes". We'll set everything up and you pay nothing until your leads are getting texts.</p>
+        <p class="lead">Email us the word "yes". We'll set everything up, and you pay nothing until a homeowner shows up for an inspection.</p>
         <div class="cta-row">
           <a class="btn btn-amber js-yes" href="mailto:help@mapdeltahq.com?subject=Yes%2C%20set%20up%20MapDelta&amp;body=Yes.%20My%20website%20is%3A%20">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -495,10 +496,6 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
     var items=[].slice.call(thread.children).filter(function(n){return !n.classList.contains('typing');});
     var typing=thread.querySelector('.typing');
     phone.classList.add('seq');
-    var t0=performance.now(),secs=0,run=true;
-    clock.textContent='0:00';
-    function tick(now){if(!run)return;secs=Math.min(38,Math.floor((now-t0)/40));clock.textContent='0:'+(secs<10?'0':'')+secs;if(secs<38)requestAnimationFrame(tick);}
-    requestAnimationFrame(tick);
     var plan=[[0,350],[1,1750],[2,2700],[3,3800],[4,4700],[5,5500]];
     items[0].classList.add('on');
     setTimeout(function(){typing.classList.add('show');},500);
