@@ -19,22 +19,22 @@
 <style>
 /* Layout: slate "night" hero with a live text thread, then light sections cut by a roof-pitch edge; a 6 PM to 9 AM night strip is the signature graphic. */
 :root{
-  --page:#F1F3F2; --surface:#FFFFFF; --ink:#141C24; --muted:#56626D; --line:#D6DCDB;
-  --slate:#17212B; --slate-2:#22303D; --on-slate:#EEF2F4; --on-slate-muted:#9DABB6; --slate-line:#33434F;
-  --amber:#FFB21E; --amber-ink:#1C1405; --amber-deep:#9A5B00; --amber-soft:#FFF1D2;
-  --bubble-out:#2F7CF6; --bubble-in:#E7EBEE; --bubble-in-ink:#141C24; --ok:#1E8A55;
+  --page:#F4EFE3; --surface:#FFFCF5; --ink:#17261D; --muted:#5A665C; --line:#DCD3BF;
+  --slate:#1D3A2B; --slate-2:#264A37; --on-slate:#F4EFE3; --on-slate-muted:#B8C5B8; --slate-line:#36594A;
+  --amber:#D9B45A; --amber-ink:#1A1505; --amber-deep:#7A5A12; --amber-soft:#F4E7C2;
+  --bubble-out:#2F7CF6; --bubble-in:#ECE6D8; --bubble-in-ink:#17261D; --ok:#2E7D4F;
   --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
   --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --page:#0E151C; --surface:#16212B; --ink:#E9EEF1; --muted:#A1AEB8; --line:#2A3A47;
-  --slate:#0A1016; --slate-2:#141E28; --slate-line:#2A3A47;
-  --amber-deep:#FFC24D; --amber-soft:#2B2210; --bubble-in:#25323E; --bubble-in-ink:#E9EEF1; --ok:#4FCB8B; color-scheme:dark}}
+  --page:#0F1913; --surface:#16241C; --ink:#EEE9DC; --muted:#A9B4A9; --line:#2A3D31;
+  --slate:#0B140F; --slate-2:#13221A; --slate-line:#2A3D31;
+  --amber-deep:#E3C46F; --amber-soft:#2A2413; --bubble-in:#22332A; --bubble-in-ink:#EEE9DC; --ok:#5FCB8B; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --page:#0E151C; --surface:#16212B; --ink:#E9EEF1; --muted:#A1AEB8; --line:#2A3A47;
-  --slate:#0A1016; --slate-2:#141E28; --slate-line:#2A3A47;
-  --amber-deep:#FFC24D; --amber-soft:#2B2210; --bubble-in:#25323E; --bubble-in-ink:#E9EEF1; --ok:#4FCB8B; color-scheme:dark}
+  --page:#0F1913; --surface:#16241C; --ink:#EEE9DC; --muted:#A9B4A9; --line:#2A3D31;
+  --slate:#0B140F; --slate-2:#13221A; --slate-line:#2A3D31;
+  --amber-deep:#E3C46F; --amber-soft:#2A2413; --bubble-in:#22332A; --bubble-in-ink:#EEE9DC; --ok:#5FCB8B; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -53,8 +53,8 @@ a{color:inherit}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;font:700 1.08rem/1 var(--display);letter-spacing:-.01em;padding:18px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
-.btn-amber{background:var(--amber);color:var(--amber-ink);box-shadow:0 10px 30px -10px rgba(255,178,30,.55)}
-.btn-amber:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(255,178,30,.7)}
+.btn-amber{background:var(--amber);color:var(--amber-ink);box-shadow:0 10px 30px -10px rgba(217,180,90,.55)}
+.btn-amber:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(217,180,90,.7)}
 .btn svg{width:18px;height:18px;flex:none}
 .btn[disabled]{opacity:.6;cursor:wait}
 
@@ -62,7 +62,7 @@ a{color:inherit}
 .hero{background:var(--slate);color:var(--on-slate);position:relative;overflow:hidden;
   margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
 .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(60% 50% at 85% 20%,rgba(47,124,246,.18),transparent 70%),radial-gradient(40% 40% at 10% 100%,rgba(255,178,30,.10),transparent 70%)}
+  background:radial-gradient(60% 50% at 85% 20%,rgba(47,124,246,.18),transparent 70%),radial-gradient(40% 40% at 10% 100%,rgba(217,180,90,.10),transparent 70%)}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;position:relative}
 .brand{display:inline-flex;align-items:center;gap:10px;font:800 1.25rem/1 var(--display);color:var(--on-slate);text-decoration:none;letter-spacing:-.02em}
 .brand svg{width:28px;height:20px}
@@ -93,9 +93,9 @@ a{color:inherit}
 .ph-who span{font-size:.75rem;color:#56626D}
 .thread{display:flex;flex-direction:column;gap:8px;padding:14px 14px 16px;min-height:356px}
 .sys{align-self:center;font:600 .68rem/1.3 var(--mono);color:#7A8690;text-align:center;letter-spacing:.02em}
-.sys.alert{color:#9A5B00;background:#FFF1D2;padding:6px 10px;border-radius:8px}
+.sys.alert{color:#7A5A12;background:#F4E7C2;padding:6px 10px;border-radius:8px}
 .b{max-width:84%;padding:9px 13px;border-radius:18px;font-size:.9rem;line-height:1.35}
-.b.in{align-self:flex-start;background:#E7EBEE;color:#141C24;border-bottom-left-radius:6px}
+.b.in{align-self:flex-start;background:var(--bubble-in);color:var(--bubble-in-ink);border-bottom-left-radius:6px}
 .b.out{align-self:flex-end;background:#2F7CF6;color:#FFFFFF;border-bottom-right-radius:6px}
 .booked{align-self:stretch;display:flex;align-items:center;gap:10px;background:#E6F5EC;color:#14532D;border-radius:14px;padding:10px 12px;font:600 .85rem/1.3 var(--body)}
 .booked svg{width:20px;height:20px;flex:none;color:#1E8A55}
@@ -120,7 +120,7 @@ section{padding-block:clamp(64px,9vw,112px)}
 .night{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px)}
 .strip{position:relative;height:200px;margin-top:8px}
 .track{position:absolute;left:0;right:0;top:50%;height:10px;transform:translateY(-50%);border-radius:999px;
-  background:linear-gradient(90deg,var(--slate-2) 0%,var(--slate) 40%,var(--slate) 75%,#7A8C99 100%)}
+  background:linear-gradient(90deg,var(--slate-2) 0%,var(--slate) 40%,var(--slate) 75%,#8FA393 100%)}
 .hours{position:absolute;left:0;right:0;top:calc(50% + 14px);display:flex;justify-content:space-between;font:600 .72rem/1 var(--mono);color:var(--muted)}
 .mk{position:absolute;display:grid;gap:4px;width:max-content;max-width:min(260px,58vw)}
 .mk::before{content:"";position:absolute;width:2px;background:currentColor;left:0}
@@ -262,7 +262,7 @@ details p{color:var(--muted);padding-bottom:20px;max-width:65ch}
   <div class="wrap">
     <nav class="nav" aria-label="Main">
       <a class="brand" href="#top" aria-label="MapDelta home">
-        <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 18 14 3l13 15" fill="none" stroke="#FFB21E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 18 14 3l13 15" fill="none" stroke="#D9B45A" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
         MapDelta
       </a>
       <a class="nav-cta" href="#yes">Say yes</a>
