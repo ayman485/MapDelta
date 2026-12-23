@@ -1,3 +1,16 @@
+# MapDelta site: sourcing desk for staffing agencies (23 Dec 2026)
+
+The home page now sells candidate shortlists to small US staffing agencies: send a job post, get up to 5 checked people within 48 hours, first 3 roles free, then $1,500 a month.
+
+- `index.html`, `site.css`, `fonts/schibsted.woff2`: new page. The sample shortlist is fictional; never swap in real candidates or agencies.
+- `privacy/`, `terms/`: rewritten for this service, including how candidate profiles are handled.
+- `roofers/index.html`: previous home page, moved and set to noindex. It and `/freight/` are no longer linked or in the sitemap.
+- `og-image.png`, `tools/og.html`: new social image.
+
+The form posts to FormSubmit at help@mapdeltahq.com. FormSubmit must be activated once from that inbox.
+
+---
+
 # MapDelta site: Missed-Lead Desk for roofing contractors (21 Nov 2026)
 
 The home page now sells the **MapDelta Missed-Lead Desk** to US roofing contractors: a text reply to every new lead in under 60 seconds, 7 days of follow-up, estimates booked on the roofer's calendar. 14 days free, then $600 a month, month to month; a month is free if fewer than 3 extra estimates are booked. The freight Billing Desk page moved to **/freight/** (asset paths and canonical updated), so links in freight outreach emails keep working.
