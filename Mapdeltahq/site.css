@@ -33,7 +33,7 @@ a{color:inherit;text-underline-offset:3px}
 /* Hero and the marked-up post */
 .hero{position:relative;background:linear-gradient(var(--forest),var(--forest)) top/100% calc(100% - 110px) no-repeat;color:var(--cream)}
 .hero .grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(32px,5vw,76px);align-items:center;padding-top:clamp(16px,2.4vw,36px)}
-.hero .copy{padding-bottom:110px}
+.hero .copy{padding-bottom:156px}
 .hero .lead{margin-top:22px;color:var(--soft)}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
 .go p{font-size:16px;color:var(--soft);max-width:44ch;line-height:1.4}
