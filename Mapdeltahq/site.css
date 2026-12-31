@@ -88,13 +88,15 @@ a{color:inherit;text-underline-offset:3px}
 .duo ul{margin-top:18px}
 
 /* Price */
-.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:40px}
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px}
 .price>div{padding:clamp(26px,3.6vw,48px)}
 .price .free{background:var(--brass)}
+.price .first{background:#ebe3cf}
 .price .pay{background:var(--paper)}
-.price strong{display:block;font-weight:800;font-size:clamp(46px,6.4vw,84px);line-height:1;letter-spacing:-.04em}
+.price strong{display:block;font-weight:800;font-size:clamp(46px,5.4vw,72px);line-height:1;letter-spacing:-.04em}
 .price span{display:block;margin-top:8px;font-weight:700;font-size:20px}
 .price p{margin-top:16px;max-width:42ch}
+.fine{margin-top:22px;font-size:18px;max-width:64ch}
 
 /* FAQ */
 details{border-top:1px solid var(--line)}

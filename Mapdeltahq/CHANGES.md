@@ -1,6 +1,6 @@
 # MapDelta site: sourcing desk for staffing agencies (23 Dec 2026)
 
-The home page now sells candidate shortlists to small US staffing agencies: send a job post, get up to 5 checked people within 48 hours, first 3 roles free, then $1,500 a month.
+The home page now sells candidate shortlists to small US staffing agencies: send a job post, get up to 5 checked people within 48 hours, first 3 roles free, then $500 for the first month, then $1,500 a month once a candidate of ours is hired (price changed 31 Dec 2026).
 
 - `index.html`, `site.css`, `fonts/schibsted.woff2`: new page. The sample shortlist is fictional; never swap in real candidates or agencies.
 - `privacy/`, `terms/`: rewritten for this service, including how candidate profiles are handled.
